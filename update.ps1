@@ -2,6 +2,10 @@
 
 #region Init
 Set-Location ~
+
+if (Test-Path $PROFILE) {
+	. $PROFILE
+}
 #endregion Init
 
 #region Settings
